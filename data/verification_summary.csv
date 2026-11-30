@@ -1,0 +1,39 @@
+id,check,value,tolerance,reference,passed
+V1,Coded gradient vs SymPy derivative (2000 random points),4.6696859232608017e-14,1e-10,SymPy,True
+V2,Coded Hessian vs SymPy derivative (2000 random points),3.412080119949948e-13,1e-09,SymPy,True
+V3,Characteristic polynomial: lambda^4+(4-Oxx-Oyy)lambda^2+OxxOyy-Oxy^2 (symbolic),0.0,0.0,SymPy,True
+V4,"Hessian at L4: Oxx=3/4, Oyy=9/4, Oxy=(3 sqrt3/4)(1-2mu)",8.881784197001252e-16,1e-12,analytic,True
+V5,Max |grad Omega| at all computed equilibria (selected mu),1.2212453270876722e-15,1e-12,definition,True
+V6,"Bisection/Brent vs independent fsolve (all L-points, selected mu)",7.305782100964283e-15,1e-09,scipy.fsolve,True
+V7,Earth-Moon-like L1 x (0.8369 to 4 d.p.),1.8007316930357398e-05,5e-05,literature,True
+V8,Earth-Moon-like L2 x (1.1557 to 4 d.p.),-2.0086905264671273e-05,5e-05,literature,True
+V9,Earth-Moon-like L3 x (-1.0051 to 4 d.p.),3.759817950155231e-05,5e-05,literature,True
+V10,Equal masses: L1 at the barycentre (x=0),2.189994627498286e-17,1e-12,symmetry,True
+V11,Equal masses: x(L2)+x(L3)=0,0.0,1e-12,symmetry,True
+V12,Equal masses: x(L2)=1.19841 (literature),-3.85544507985891e-06,5e-06,literature,True
+V13,"C(L4)=3-mu(1-mu), mu=0.1",0.0,1e-13,analytic,True
+V13b,Collinear points: roots of the analytic quintics vs Brent solver,8.881784197001252e-16,1e-09,analytic quintics,True
+V14,Hill-radius approximation of L1 distance: error order in rho (expect 1),0.0071503729784292425,0.1,theory,True
+V15,First-order series rho(1-rho/3): error order in rho (expect 2),-0.08081475996190002,0.15,theory,True
+V16,L3 series -(1+5mu/12): error order in mu (expect 3: the mu^2 term vanishes),0.0010703406622405431,0.15,theory,True
+V16b,L3 next-term coefficient: (x+1+5mu/12)/mu^3 -> 1127/20736 (mu=1e-3),3.1844424762485224e-05,0.0001,series,True
+V17,"Numerical eigenvalues vs closed-form roots (all points, all mu)",1.0791754089661145e-13,1e-06,analytic quartic,True
+V18,Eigenvector residual max |A v - lambda v| (selected mu),4.728885468085379e-15,1e-12,definition,True
+V19,kappa=(1-mu)/r1^3+mu/r2^3 > 1 at L1-L3 (min kappa - 1 > 0),0.0,0.0,theory,True
+V20,"Collinear points unstable for every mu: min over mu,L1-3 of max Re(lambda) > 0",0.0,0.0,theory,True
+V21,Critical mu from eigenvalue bisection vs (1-sqrt(23/27))/2,3.2106262093378746e-13,1e-09,Routh-Gascheau,True
+V22,Frequency ratio 3:1 at analytic mu,4.884981308350689e-15,1e-07,analytic,True
+V23,Frequency ratio 2:1 at analytic mu,7.105427357601002e-15,1e-07,analytic,True
+V24_L1_mu=0.01215,Measured departure rate vs Re(lambda): L1 mu=0.01215,3.59817393890614e-06,0.001,linear theory,True
+V24_L2_mu=0.01215,Measured departure rate vs Re(lambda): L2 mu=0.01215,5.408028413927203e-06,0.001,linear theory,True
+V24_L3_mu=0.01215,Measured departure rate vs Re(lambda): L3 mu=0.01215,0.0002371657463853393,0.001,linear theory,True
+V24_L4_mu=0.05,Measured departure rate vs Re(lambda): L4 mu=0.05,1.4797593070694584e-05,0.001,linear theory,True
+V24_L4_mu=0.1,Measured departure rate vs Re(lambda): L4 mu=0.1,4.637479232889022e-06,0.001,linear theory,True
+V24_L4_mu=0.3,Measured departure rate vs Re(lambda): L4 mu=0.3,1.1961621693437054e-06,0.001,linear theory,True
+V24_L4_mu=0.5,Measured departure rate vs Re(lambda): L4 mu=0.5,3.7996982387491523e-07,0.001,linear theory,True
+V25,"L4 small-oscillation frequencies (FFT) vs analytic, max relative error",0.00023409371354975587,0.005,analytic,True
+V26_L1,Linearisation error scales as delta^2 (L1): slope-2,0.015576434526323624,0.1,Taylor theory,True
+V26_L4,Linearisation error scales as delta^2 (L4): slope-2,0.03806938394217907,0.1,Taylor theory,True
+V27,"Jacobi-constant drift, worst trajectory in this study",3.981259766305811e-12,1e-09,conservation law,True
+V28,"DOP853 vs Radau (independent method), L4 orbit, T=100: final-state difference",1.2399743119615902e-11,1e-06,cross-solver,True
+V29,Tolerance convergence: rtol=1e-11 vs 1e-13 final state,1.1006437302942054e-10,1e-08,convergence,True
